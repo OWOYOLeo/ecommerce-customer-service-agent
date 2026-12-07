@@ -1,0 +1,40 @@
+{
+  "total": 493,
+  "splits": {
+    "dev": 204,
+    "test": 289
+  },
+  "per_label": {
+    "query": 25,
+    "complaint": 24,
+    "request": 24,
+    "greeting": 24,
+    "escalation": 24,
+    "technical": 24,
+    "billing": 24,
+    "account": 24,
+    "feedback": 24,
+    "order_status": 24,
+    "logistics": 24,
+    "refund": 24,
+    "invoice": 24,
+    "payment_issue": 24,
+    "account_security": 24,
+    "technical_login": 24,
+    "technical_crash": 24,
+    "human_handoff": 24,
+    "other": 60
+  },
+  "sources": {
+    "ecommerce_corpus": 199,
+    "handwritten": 294
+  },
+  "uncertain": 33,
+  "review": {
+    "sheet_rows": 147,
+    "reviewed": 0,
+    "agreement": null,
+    "cohen_kappa": null,
+    "corrected": 0
+  }
+}

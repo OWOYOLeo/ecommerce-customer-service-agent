@@ -1,0 +1,82 @@
+{"id": "q001", "type": "direct", "query": "退款申请提交后多久审核？", "answers": ["系统会在 1-3 个工作日内审核"], "source": "handwritten", "relevant_docs": ["退款政策"]}
+{"id": "q008", "type": "direct", "query": "发货后物流信息多久会更新", "answers": ["物流信息通常在发货后 24 小时内更新"], "source": "handwritten", "relevant_docs": ["订单查询"]}
+{"id": "q011", "type": "direct", "query": "怎么开启两步验证", "answers": ["可以在安全设置中开启两步验证"], "source": "handwritten", "relevant_docs": ["账户安全"]}
+{"id": "q016", "type": "direct", "query": "积分怎么累积", "answers": ["每消费 1 元累积 1 积分"], "source": "handwritten", "relevant_docs": ["会员与积分"]}
+{"id": "q021", "type": "direct", "query": "标准配送几天能到", "answers": ["标准配送：3-5 个工作日送达"], "source": "handwritten", "relevant_docs": ["配送说明"]}
+{"id": "q026", "type": "direct", "query": "Commerce Support Agent 的专业版多少钱一个月", "answers": ["专业版：每月 499 元"], "source": "handwritten", "relevant_docs": ["订阅计划与定价"]}
+{"id": "q029", "type": "direct", "query": "调用接口超时应该怎么处理", "answers": ["建议设置 30 秒超时，如果超时可以重试一次"], "source": "handwritten", "relevant_docs": ["常见集成问题"]}
+{"id": "q034", "type": "direct", "query": "v2.0 的 Docker 镜像有多大", "answers": ["Docker 镜像从 3.5GB 缩减至 500MB"], "source": "handwritten", "relevant_docs": ["版本更新日志 v2.0"]}
+{"id": "q036", "type": "direct", "query": "报 403 权限不足怎么排查", "answers": ["确认账户未被冻结"], "source": "handwritten", "relevant_docs": ["故障排查：登录问题"]}
+{"id": "q042", "type": "direct", "query": "换货只能换同款吗", "answers": ["换货只支持同款同价商品更换尺码或颜色"], "source": "handwritten", "relevant_docs": ["换货政策"]}
+{"id": "q045", "type": "direct", "query": "哪些商品不支持七天无理由退货", "answers": ["定制类商品、鲜活易腐的生鲜食品、贴身内衣和泳衣"], "source": "handwritten", "relevant_docs": ["七天无理由退货的例外商品"]}
+{"id": "q052", "type": "direct", "query": "秒杀买的商品能保价吗", "answers": ["参加秒杀、拼团、限时抢购等活动的价格不在保价范围内"], "source": "handwritten", "relevant_docs": ["价格保护规则"]}
+{"id": "q056", "type": "direct", "query": "满减可以跨店凑单吗", "answers": ["可以跨店凑单"], "source": "handwritten", "relevant_docs": ["满减活动规则"]}
+{"id": "q061", "type": "direct", "query": "电子发票什么时候开", "answers": ["订单确认收货后 48 小时内自动开具"], "source": "handwritten", "relevant_docs": ["电子发票开具"]}
+{"id": "q066", "type": "direct", "query": "怎么申请增值税专用发票", "answers": ["需要先在账户设置中完成增票资质审核"], "source": "handwritten", "relevant_docs": ["增值税专用发票"]}
+{"id": "q072", "type": "direct", "query": "分期的订单退款后手续费退吗", "answers": ["已支付的手续费会随订单一起退回"], "source": "handwritten", "relevant_docs": ["分期付款说明"]}
+{"id": "q075", "type": "direct", "query": "预售的定金能退吗", "answers": ["预售商品的定金在尾款支付前取消不予退还"], "source": "handwritten", "relevant_docs": ["订单取消规则"]}
+{"id": "q080", "type": "direct", "query": "收到的东西坏了怎么处理", "answers": ["签收后 48 小时内发现商品破损"], "source": "handwritten", "relevant_docs": ["快递丢件与破损理赔"]}
+{"id": "q084", "type": "direct", "query": "拒收的包裹退回后怎么退款", "answers": ["系统会自动发起退款，退款金额扣除已产生的运费"], "source": "handwritten", "relevant_docs": ["签收与拒收注意事项"]}
+{"id": "q089", "type": "direct", "query": "能寄到香港吗", "answers": ["目前支持配送到香港、澳门和台湾地区"], "source": "handwritten", "relevant_docs": ["港澳台及海外配送"]}
+{"id": "q093", "type": "direct", "query": "一个手机号能注册几个账号", "answers": ["一个手机号只能注册一个账号"], "source": "handwritten", "relevant_docs": ["账号注册与手机号换绑"]}
+{"id": "q099", "type": "direct", "query": "账号被盗了怎么办", "answers": ["请立即通过「忘记密码」修改密码"], "source": "handwritten", "relevant_docs": ["账号被盗处理"]}
+{"id": "q103", "type": "direct", "query": "收不到短信验证码怎么办", "answers": ["验证码短信是否被手机安全软件拦截"], "source": "handwritten", "relevant_docs": ["收不到验证码"]}
+{"id": "q110", "type": "direct", "query": "怎么取消自动续费", "answers": ["在「我的 - 会员中心 - 自动续费管理」中关闭"], "source": "handwritten", "relevant_docs": ["取消自动续费"]}
+{"id": "q115", "type": "direct", "query": "送修一般要多久", "answers": ["维修周期一般为 7-15 个工作日"], "source": "handwritten", "relevant_docs": ["商品保修与售后维修"]}
+{"id": "q120", "type": "direct", "query": "人工客服几点上班", "answers": ["在线人工客服的服务时间为每天 9:00-22:00"], "source": "handwritten", "relevant_docs": ["人工客服服务时间"]}
+{"id": "q124", "type": "direct", "query": "礼品卡有效期多久", "answers": ["有效期为 3 年"], "source": "handwritten", "relevant_docs": ["礼品卡与账户余额"]}
+{"id": "q130", "type": "direct", "query": "怎么关闭活动推送", "answers": ["在「我的 - 设置 - 消息通知」中分别开关物流通知、活动通知和客服消息提醒"], "source": "handwritten", "relevant_docs": ["消息通知设置"]}
+{"id": "q133", "type": "direct", "query": "买的水果烂了怎么处理", "answers": ["请在签收后 24 小时内拍照申请售后"], "source": "handwritten", "relevant_docs": ["生鲜商品售后"]}
+{"id": "q179", "type": "direct", "query": "积分有什么用", "answers": ["积分可以在下次购物时抵扣"], "source": "ecommerce_corpus", "source_id": "train:240992", "relevant_docs": ["会员与积分"]}
+{"id": "q185", "type": "direct", "query": "可以开增值税专票吗", "answers": ["企业用户可以申请增值税专用发票"], "source": "ecommerce_corpus", "source_id": "train:34410", "relevant_docs": ["增值税专用发票"]}
+{"id": "q002", "type": "paraphrase", "query": "钱退回我原来付款的账户要等几天", "answers": ["款项将在 5-7 个工作日内退回原支付账户"], "source": "handwritten", "relevant_docs": ["退款政策"]}
+{"id": "q010", "type": "paraphrase", "query": "有人在别的地方登了我的号会怎样", "answers": ["系统会自动锁定账户并发送通知"], "source": "handwritten", "relevant_docs": ["账户安全"]}
+{"id": "q017", "type": "paraphrase", "query": "多少积分能抵一块钱", "answers": ["100 积分 = 1 元"], "source": "handwritten", "relevant_docs": ["会员与积分"]}
+{"id": "q024", "type": "paraphrase", "query": "我住在比较偏的地方，送货会不会慢", "answers": ["偏远地区可能需要额外 2-3 天"], "source": "handwritten", "relevant_docs": ["配送说明"]}
+{"id": "q030", "type": "paraphrase", "query": "怎样让机器人记得我上一句说了什么", "answers": ["每次请求传入相同的 conv_id 即可"], "source": "handwritten", "relevant_docs": ["常见集成问题"]}
+{"id": "q040", "type": "paraphrase", "query": "东西寄回仓库以后多久开始给我退钱", "answers": ["仓库签收后 1-3 个工作日内完成验货"], "source": "handwritten", "relevant_docs": ["退货流程"]}
+{"id": "q046", "type": "paraphrase", "query": "游戏兑换码拆开了还能退吗", "answers": ["已拆封的数码软件与游戏兑换码"], "source": "handwritten", "relevant_docs": ["七天无理由退货的例外商品"]}
+{"id": "q054", "type": "paraphrase", "query": "退款以后我用掉的券还能回来吗", "answers": ["订单全部退款后，未过期的优惠券会退回账户"], "source": "handwritten", "relevant_docs": ["优惠券使用规则"]}
+{"id": "q059", "type": "paraphrase", "query": "晒图评价有没有奖励", "answers": ["发表带图评价可额外获得 10 积分"], "source": "handwritten", "relevant_docs": ["积分获取与扣回"]}
+{"id": "q067", "type": "paraphrase", "query": "我是个人买东西能开专票吗", "answers": ["个人用户不能申请增值税专用发票"], "source": "handwritten", "relevant_docs": ["增值税专用发票"]}
+{"id": "q071", "type": "paraphrase", "query": "分三期要不要额外付钱", "answers": ["3 期免手续费"], "source": "handwritten", "relevant_docs": ["分期付款说明"]}
+{"id": "q079", "type": "paraphrase", "query": "快递要是弄丢了谁负责", "answers": ["确认包裹丢失的，平台会先行赔付或重新补发"], "source": "handwritten", "relevant_docs": ["物流信息长时间不更新"]}
+{"id": "q086", "type": "paraphrase", "query": "预售说好的时间没发货有补偿吗", "answers": ["获得实付金额 5% 的延迟补偿"], "source": "handwritten", "relevant_docs": ["预售商品发货时间"]}
+{"id": "q094", "type": "paraphrase", "query": "以前的手机号不用了，想换绑新号怎么办", "answers": ["通过人脸识别加身份证信息申诉换绑"], "source": "handwritten", "relevant_docs": ["账号注册与手机号换绑"]}
+{"id": "q098", "type": "paraphrase", "query": "一张身份证最多绑几个号", "answers": ["一个身份证最多可以认证 3 个账号"], "source": "handwritten", "relevant_docs": ["实名认证"]}
+{"id": "q104", "type": "paraphrase", "query": "一天最多能收几次验证码", "answers": ["同一手机号每天最多获取 10 次验证码"], "source": "handwritten", "relevant_docs": ["收不到验证码"]}
+{"id": "q109", "type": "paraphrase", "query": "开了付费会员后悔了能退吗", "answers": ["开通后 7 天内且未使用任何权益的，可以申请全额退款"], "source": "handwritten", "relevant_docs": ["PLUS 会员开通与权益"]}
+{"id": "q117", "type": "paraphrase", "query": "东西质量有问题除了退钱还有别的补偿吗", "answers": ["还可获得最高 50 元的补偿券"], "source": "handwritten", "relevant_docs": ["商品质量问题处理"]}
+{"id": "q121", "type": "paraphrase", "query": "半夜找不到真人客服怎么办", "answers": ["人工客服会在上班后 2 小时内回复"], "source": "handwritten", "relevant_docs": ["人工客服服务时间"]}
+{"id": "q128", "type": "paraphrase", "query": "我的旧版本 App 还能一直用吗", "answers": ["低于 v1.8 的版本将于 2026 年 12 月 31 日后停止服务"], "source": "handwritten", "relevant_docs": ["App 版本更新与系统要求"]}
+{"id": "q134", "type": "paraphrase", "query": "生鲜坏了还要把东西寄回去吗", "answers": ["无需寄回商品"], "source": "handwritten", "relevant_docs": ["生鲜商品售后"]}
+{"id": "q154", "type": "paraphrase", "query": "银卡会员要消费多少才能升级", "answers": ["银卡会员（累计消费 1000 元）"], "source": "handwritten", "relevant_docs": ["会员与积分"]}
+{"id": "q156", "type": "paraphrase", "query": "寄到台湾大概要几天", "answers": ["时效约 5-10 个工作日"], "source": "handwritten", "relevant_docs": ["港澳台及海外配送"]}
+{"id": "q159", "type": "paraphrase", "query": "Commerce Support Agent 能听懂英文吗", "answers": ["目前主要支持中文和英文"], "source": "handwritten", "relevant_docs": ["常见集成问题"]}
+{"id": "q177", "type": "paraphrase", "query": "退款也是退回花呗吗", "answers": ["款项将在 5-7 个工作日内退回原支付账户"], "source": "ecommerce_corpus", "source_id": "train:134590", "relevant_docs": ["退款政策"]}
+{"id": "q187", "type": "paraphrase", "query": "显示已经签收了可我根本没拿到", "answers": ["以代收时间作为签收时间"], "source": "ecommerce_corpus", "source_id": "train:194154", "relevant_docs": ["签收与拒收注意事项"]}
+{"id": "q191", "type": "paraphrase", "query": "买了一百多块为什么还收邮费", "answers": ["免运费（订单满 99 元）"], "source": "ecommerce_corpus", "source_id": "train:45436", "relevant_docs": ["配送说明"]}
+{"id": "q196", "type": "paraphrase", "query": "给好评能返现金吗", "answers": ["也不能以返现诱导好评"], "source": "ecommerce_corpus", "source_id": "train:849624", "relevant_docs": ["评价规则"]}
+{"id": "q003", "type": "colloquial", "query": "买了才3天能不能不要了直接退钱", "answers": ["用户在购买后 7 天内可以申请无理由退款"], "source": "handwritten", "relevant_docs": ["退款政策"]}
+{"id": "q041", "type": "colloquial", "query": "包裹里要不要放个纸条写啥", "answers": ["附上写有订单号的纸条"], "source": "handwritten", "relevant_docs": ["退货流程"]}
+{"id": "q055", "type": "colloquial", "query": "券过期了能不能再给我发一张", "answers": ["过期自动失效且不补发"], "source": "handwritten", "relevant_docs": ["优惠券使用规则"]}
+{"id": "q092", "type": "colloquial", "query": "没收到取件码短信咋办", "answers": ["可以在物流详情中查看取件信息"], "source": "handwritten", "relevant_docs": ["驿站和快递柜取件"]}
+{"id": "q112", "type": "colloquial", "query": "在支付宝里签的自动扣费也要取消吗", "answers": ["还需要在对应支付应用的「自动扣费」中解约"], "source": "handwritten", "relevant_docs": ["取消自动续费"]}
+{"id": "q138", "type": "colloquial", "query": "登不上去一直说我认证失败", "answers": ["登录失败 401 错误：表示认证失败"], "source": "handwritten", "relevant_docs": ["技术故障排查"]}
+{"id": "q140", "type": "colloquial", "query": "退款到底多久能到啊 等半天了", "answers": ["款项将在 5-7 个工作日内退回原支付账户"], "source": "handwritten", "relevant_docs": ["退款政策"]}
+{"id": "q182", "type": "colloquial", "query": "可以用vx付款吗", "answers": ["平台支持微信支付、支付宝"], "source": "ecommerce_corpus", "source_id": "train:32484", "relevant_docs": ["支持的支付方式"]}
+{"id": "q186", "type": "colloquial", "query": "物流还是不更新 咋回事", "answers": ["如果超过 48 小时没有任何更新"], "source": "ecommerce_corpus", "source_id": "train:464528", "relevant_docs": ["物流信息长时间不更新"]}
+{"id": "q192", "type": "colloquial", "query": "下单一个礼拜了还不发货", "answers": ["普通商品承诺付款后 48 小时内发货"], "source": "ecommerce_corpus", "source_id": "train:360090", "relevant_docs": ["缺货与延迟发货补偿"]}
+{"id": "q141", "type": "multi", "query": "退货寄回去以后，要多久钱才能回到我账户", "answers": ["仓库签收后 1-3 个工作日内完成验货", "款项将在 5-7 个工作日内退回原支付账户"], "source": "handwritten", "relevant_docs": ["退款政策", "退货流程"]}
+{"id": "q144", "type": "multi", "query": "分期付款要实名吗，最低多少钱能分期", "answers": ["使用分期付款、提现余额或购买部分特殊商品时需要完成实名认证", "单笔订单满 600 元可以使用分期付款"], "source": "handwritten", "relevant_docs": ["分期付款说明", "实名认证"]}
+{"id": "q146", "type": "multi", "query": "包裹破损了想换货，能换几次，多久发出", "answers": ["签收后 48 小时内发现商品破损", "每个订单最多可换货 1 次"], "source": "handwritten", "relevant_docs": ["快递丢件与破损理赔", "换货政策"]}
+{"id": "q149", "type": "multi", "query": "企业采购要开专票，需要先做哪些认证和审核", "answers": ["需要先在账户设置中完成增票资质审核", "企业采购需要先完成企业认证"], "source": "handwritten", "relevant_docs": ["企业采购与大宗订单", "增值税专用发票"]}
+{"id": "q152", "type": "multi", "query": "生鲜能七天无理由退吗，坏了多久内要申请", "answers": ["鲜活易腐的生鲜食品", "请在签收后 24 小时内拍照申请售后"], "source": "handwritten", "relevant_docs": ["七天无理由退货的例外商品", "生鲜商品售后"]}
+{"id": "q161", "type": "unanswerable", "query": "你们支持数字人民币支付吗", "answers": [], "source": "handwritten"}
+{"id": "q164", "type": "unanswerable", "query": "你们招聘兼职客服吗", "answers": [], "source": "handwritten"}
+{"id": "q166", "type": "unanswerable", "query": "宠物可以托运吗", "answers": [], "source": "handwritten"}
+{"id": "q169", "type": "unanswerable", "query": "明天会下雨吗", "answers": [], "source": "handwritten"}
+{"id": "q171", "type": "unanswerable", "query": "能开发一个定制版小程序吗", "answers": [], "source": "handwritten"}
+{"id": "q174", "type": "unanswerable", "query": "你们的仓库在哪个城市", "answers": [], "source": "handwritten"}
+{"id": "q198", "type": "unanswerable", "query": "一个账号能领几张优惠券", "answers": [], "source": "ecommerce_corpus", "source_id": "train:95542"}
+{"id": "q201", "type": "unanswerable", "query": "明明付过钱了怎么还显示没付款", "answers": [], "source": "ecommerce_corpus", "source_id": "train:950490"}

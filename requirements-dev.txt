@@ -1,0 +1,8 @@
+# 开发和测试依赖：.venv/bin/python -m pip install -r requirements-dev.txt
+# 运行测试：.venv/bin/python -m pytest tests -p no:cacheprovider
+-r requirements.txt
+
+pytest==9.1.1
+fakeredis[lua]==2.38.0     # 内存版 Redis；lua 扩展（lupa）用来执行会话锁和限流的 Lua 脚本
+pyarrow==25.0.1             # 读取 C-MTEB 评测数据（parquet），只在 evaluation/retrieval_eval.py cmteb 时需要
+jieba==0.42.1               # 中文分词，evaluation/retrieval_eval.py 的 BM25 关键词检索基线（bm25-jieba）
